@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Etiqueta usada por FotoUtils para no mostrar una foto en una fila reciclada -->
+    <item name="tag_foto_ruta" type="id" />
+</resources>

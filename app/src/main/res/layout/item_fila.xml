@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fila genérica: título, subtítulo y etiqueta de estado -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="72dp"
+    android:orientation="horizontal" android:gravity="center_vertical" android:paddingVertical="8dp"
+    android:background="?attr/selectableItemBackground" android:clickable="true" android:focusable="true">
+
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical">
+        <TextView android:id="@+id/tvTitulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceTitleSmall" android:maxLines="1" android:ellipsize="end"
+            tools:text="Unión Miraflores" />
+        <TextView android:id="@+id/tvSubtitulo" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceBodySmall" android:textColor="?attr/colorOnSurfaceVariant"
+            android:maxLines="2" android:ellipsize="end"
+            tools:text="Carlos Ramírez Torres" />
+    </LinearLayout>
+
+    <TextView android:id="@+id/tvEtiqueta" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="12dp" android:textAppearance="?attr/textAppearanceLabelSmall"
+        tools:text="Activo" />
+</LinearLayout>

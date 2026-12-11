@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:navigationIcon="@drawable/ic_back" app:navigationContentDescription="@string/cd_volver" />
+
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="16dp">
+
+            <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="@string/cm_sec_estado" />
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilDenominacion"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_denominacion">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etDenominacion"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapWords" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilTemporada"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_temporada">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTemporada"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilAnio"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_anio">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etAnio"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:inputType="number" android:maxLength="4" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilInicio"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_fecha_inicio">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etInicio"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="date" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilFin"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_fecha_fin">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etFin"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="date" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="@string/cm_sec_reglas" />
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilVictoria"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_victoria">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etVictoria"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/tilEmpate"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+                android:hint="@string/cm_hint_empate">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/etEmpate"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView style="@style/Club.Seccion" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" android:text="@string/cm_sec_estado" />
+
+            <com.google.android.material.chip.ChipGroup android:id="@+id/chipsEstado"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                app:singleSelection="true" app:selectionRequired="true">
+                <com.google.android.material.chip.Chip android:id="@+id/chipPlanificado" style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:checkable="true"
+                    android:text="@string/cm_chip_planificado" />
+                <com.google.android.material.chip.Chip android:id="@+id/chipEnCurso" style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:checkable="true"
+                    android:text="@string/cm_chip_en_curso" />
+                <com.google.android.material.chip.Chip android:id="@+id/chipFinalizado" style="@style/Widget.Material3.Chip.Filter"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content" android:checkable="true"
+                    android:text="@string/cm_chip_finalizado" />
+            </com.google.android.material.chip.ChipGroup>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btnGuardar"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp"
+                android:text="@string/btn_guardar" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- IDENTIDAD PROVISIONAL: reemplazar por los colores oficiales del club.
+     Se agregaron los colores "container" y "surface variant": sin ellos Material 3 usa su
+     paleta morada por defecto en el FAB, los botones tonales, los chips y la barra inferior. -->
+<resources>
+    <color name="club_primary">#0B3D91</color>
+    <color name="club_on_primary">#FFFFFF</color>
+    <color name="club_primary_container">#D9E2FF</color>
+    <color name="club_on_primary_container">#001A43</color>
+
+    <color name="club_secondary">#F2A900</color>
+    <color name="club_on_secondary">#1A1A1A</color>
+    <color name="club_secondary_container">#FFE08A</color>
+    <color name="club_on_secondary_container">#261A00</color>
+
+    <color name="club_surface">#FFFFFF</color>
+    <color name="club_background">#F7F8FA</color>
+    <color name="club_on_surface">#1A1C1E</color>
+    <color name="club_surface_variant">#E1E2EC</color>
+    <color name="club_on_surface_variant">#555B66</color>
+    <color name="club_surface_container">#EEF0F5</color>
+    <color name="club_outline">#8A919C</color>
+    <color name="club_outline_variant">#C5C6D0</color>
+
+    <color name="club_error">#B3261E</color>
+    <color name="club_on_error">#FFFFFF</color>
+    <color name="club_error_container">#F9DEDC</color>
+    <color name="club_on_error_container">#410E0B</color>
+</resources>
